@@ -1,4 +1,4 @@
-package queues.circlearray;
+package queues.circulararray;
 
 public class ArrayQueueTester {
 	static void main(String[] args) {

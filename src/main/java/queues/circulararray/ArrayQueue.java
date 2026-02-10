@@ -1,4 +1,4 @@
-package queues.circlearray;
+package queues.circulararray;
 
 /** A class that implements a Queue ADT using a circular array
  */

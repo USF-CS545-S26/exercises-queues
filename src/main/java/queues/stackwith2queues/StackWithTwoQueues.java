@@ -1,7 +1,7 @@
 package queues.stackwith2queues;
 
-import solution.circulararray.ArrayQueue;
-import solution.circulararray.Queue;
+import queues.circulararray.ArrayQueue;
+import queues.circulararray.Queue;
 import stacks.Stack;
 
 import java.util.NoSuchElementException;
